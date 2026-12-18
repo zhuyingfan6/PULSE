@@ -1,0 +1,11 @@
+# News collection
+
+Use reporting-week articles about the six equipment categories in compact-schema.md. Procurement invitations, shortlisted/candidate notices and awards are bidding; equipment innovation, manufacturing, tests, commissioning, investment and policy are nonbidding. Keep candidate and award roles distinct. A story must disclose relevant new facts during the reporting week; do not count a new repost of an old event.
+
+For 12–18 October 2026, reference-news-seeds.csv supplies unverified discovery leads. Open them afresh and reject inaccessible, irrelevant or unsupported articles. For other weeks search the category and month, then verify the exact publication/event date in the opened document. Search snippets and generic indexes are leads, not accepted evidence.
+
+Start with readable original documents from different organizations: CSG procurement (bidding.csg.cn), State Grid procurement (ecp.sgcc.com.cn), CHN Energy procurement (chnenergybidding.com.cn), China Tower procurement (ebid.chinatowercom.cn), named regional public-resource authorities, Securities Times (stcn.com), People's Daily (people.com.cn), China Energy News (cnenergynews.cn), China Cable (chinacable.com), and supplier disclosures such as ZTT (ztt.cn), TBEA (tbea.com), NARI (nari-technology.com), Wasion announcements and Delta releases. Search additional organizations when these have no qualifying publication.
+
+Count the organization responsible for the original publication. Regional subdomains of one publisher and syndicated copies do not multiply organizations or articles. Ownership evidence comes from the document/byline/site identity. Record one article per event. A long procurement notice may support multiple providers, but remains one article. For each provider capture its name, role, equipment/lot and the relevant header. Only assign its supported categories. No disclosed provider is a legitimate empty suppliers array with a reason.
+
+Work toward at least 10 genuine publishers and 10 supported article/provider pairs with each news type 30–70%. Compile after small batches; stop when the actual thresholds pass, replacing only deficient records. Write concise supported facts and separate interpretation in Traditional Chinese. Quotes remain faithful source text.

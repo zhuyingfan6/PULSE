@@ -1,0 +1,29 @@
+{
+  "purpose": "Discovery URLs only; no prices. Open and verify each source afresh. Use only routes covering required observation months; discover other months from official indexes.",
+  "wb_index": "https://www.worldbank.org/en/research/commodity-markets",
+  "wb_pdf": {
+    "2026-01": "https://thedocs.worldbank.org/en/doc/18675f1d1639c7a34d463f59263ba0a2-0050012025/related/CMO-Pink-Sheet-January-2026.pdf",
+    "2026-04": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-April-2026.pdf",
+    "2026-07": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-July-2026.pdf",
+    "2026-10": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Pink-Sheet-October-2026.pdf"
+  },
+  "nbs": {
+    "2025-10": "https://www.stats.gov.cn/sj/zxfb/202511/t20251109_1961822.html",
+    "2025-11": "https://www.stats.gov.cn/sj/zxfbhjd/202512/t20251210_1962014.html",
+    "2025-12": "https://www.stats.gov.cn/sj/zxfbhjd/202601/t20260109_1962272.html",
+    "2026-01": "https://www.stats.gov.cn/sj/zxfb/202602/t20260211_1962587.html",
+    "2026-02": "https://www.stats.gov.cn/sj/zxfbhjd/202603/t20260309_1962729.html",
+    "2026-03": "https://www.stats.gov.cn/sj/zxfbhjd/202604/t20260410_1963263.html",
+    "2026-04": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260511_1963658.html",
+    "2026-05": "https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260610_1963922.html",
+    "2026-06": "https://www.stats.gov.cn/sj/zxfb/202607/t20260709_1964083.html",
+    "2026-07": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202608/t20260809_1965007.html",
+    "2026-08": "https://www.stats.gov.cn/zwfwck/sjfb/202609/t20260909_1965262.html",
+    "2026-09": "https://www.stats.gov.cn/sj/zxfb/202610/t20261014_1965476.html"
+  },
+  "imf_primary": [
+    "https://www.imf.org/en/Research/commodity-prices",
+    "https://data.imf.org/en/datasets/IMF.RES:PCPS"
+  ],
+  "silicon_secondary": "https://app.indexbox.io/indicators/symbol/silicon-price-lumps-cif-north-west-europe-monthly-average-world/"
+}
